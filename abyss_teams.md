@@ -1,3 +1,4 @@
+
 # RAID: Shadow Legends – Abyss Devourer Team Planner
 
 ## Role
@@ -37,8 +38,20 @@ A rotation lasts 28 days:
 - Three players participate in every battle.
 - Each player supplies two champions.
 - Six champions fight together in each battle.
-- Each player needs 24 different champions to complete the full rotation.
+- Each player needs 48 different champions to complete the full rotation.
 - Each champion can only be used once per player per rotation.
+
+Resets:
+1. Weekly reset – difficulty progression
+- Every Tuesday, between 10:30 and 13:00 UTC.
+- You receive 3 new Abyss Keys.
+- Your difficulty progression is retained. You do not have to start again on Easy.
+- You can continue fighting at your highest unlocked difficulty.
+2. 28-day rotation – champion reset
+- Every 28 days, the rotation ends.
+- All champions used during the previous rotation become available again.
+- You start the new rotation with your champion roster unlocked.
+
 
 There are two accounts under my control and a third player (clanmate).
 
@@ -62,6 +75,64 @@ Identify the affinity, damage role and support abilities that the clanmate shoul
 
 Do not assume that the clanmate will always have a particular champion or affinity available.
 
+We should use the minimum number of Hard battles needed to unlock Brutal, then put as many of the remaining runs as possible on Brutal.
+
+There are 4 difficulty levels ; easy, normal, hard and finally brutal, Ideally we want to run all keys on on brutal but will not be able to run a level until previous level is completed. Note participating in level also requires you have cleared previously level, Also participating in a level and clearing that level mean you can participate or start battle in next level.
+
+The progression rule is:
+1. Both accounts have already cleared Easy and Normal.
+2. Both accounts are therefore eligible for Hard.
+3. One account starts a Hard battle and the other joins.
+4. Once that battle is cleared, both accounts have participated in and cleared Hard, so both can progress to Brutal.
+5. All subsequent runs should be Brutal, provided both accounts remain eligible.
+
+Joining another player’s Abyss Devourer party does not consume your own Abyss Key. However, any champion you bring when joining is still counted as used for your 28-day rotation and cannot be reused, exactly as if you had led the battle. The planner must therefore treat leader and joiner participation identically for champion-lock purposes.
+
+Note: a key is only consumed for the account starting the battle, but can only join a battle if they have a key left, joining in a battle does not consume a key
+
+Assuming 12 keys per account over the full 28-day rotation:
+- Each account can start 12 battles.
+- It can join other battles without spending a key, provided it still has at least one.
+- To maximise shared battles, each account must retain its final key until it has finished joining.
+The maximum is 23 battles with both accounts participating. The remaining 24th battle can be started by the account that still has its final key, but the other account cannot join because it has no key left.
+
+Assume that battles are only started by my two account, clan mate may not be present and a random player may join
+
+So the schedule should aim for:
+- 23 shared battles.
+- 12 starts by each account.
+- 11 joins by one account and 12 by the other, depending on which account starts the final battle.
+- 46 champions for the account participating in 23 battles; 48 for the account participating in 24.
+
+Account 0 (jay7one) and Account 1(kay7one) will need to use 3 keys each, we don't care about keys used by clan mate who will need to join.
+
+1. Only jay7one or kay7one starts a battle.
+2. Starting consumes one key from the starting account.
+3. The other account can join only if it has at least one key remaining.
+4. Joining does not consume a key.
+5. The third participant can be your clanmate or a random player. We won't rely on the clanmate being available.
+
+With 12 keys per account, and a key required to join but consumed only by the starter, the maximum schedule is:
+- 24 battles started: 12 by each account.
+- 23 battles with both accounts participating.
+- One final battle with only the starting account participating, because the other account has used its last key.
+- Therefore, one account needs 48 champion selections (24 appearances), and the other needs 46 (23 appearances).
+
+- 12 keys per account per rotation.
+- Starting a battle consumes one key from the starter.
+- Joining consumes no key, but requires at least one key remaining.
+- Only your two accounts start battles.
+- The clanmate or a random player fills the third position.
+- Each account's champions are used once per rotation, whether starting or joining.
+- unused keys do not carry over into the next week
+
+Note that for this the first rotation only ;
+ account 0 and account 1 have used one key each already, and both account show that easy and normal modes have been completed, so hard and brutal will be next
+ Account 0 has already used the following champs ;
+    Marius , Sun Wo Kon when starting easy run
+    Galathir and Embrys when join normal mode for account 1
+ Account 1 has already used
+    Donatello , Embrys, when joining easy run and Gnut and Marius for starting normal run
 ---
 
 # 2. Information I will supply
@@ -463,12 +534,12 @@ Following HellHades guidance:
 
 The Abyss Devourer rewards roster depth, not just one exceptional team.
 
-For a complete rotation, each account needs 24 different champions.
+For a complete rotation, each account needs 48 different champions.
 
 As a starting point, prepare approximately:
 
-- 12 damage dealers.
-- 12 support champions.
+- 24 damage dealers.
+- 24 support champions.
 
 This is a planning guideline, not an inflexible requirement.
 
