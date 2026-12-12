@@ -1,24 +1,3 @@
-Check the correctness following notes from a raid player
-
-1. Use your Rare/Epic champs for Easy/Normal modes. Beating hard is easy for a coordinated team. Brutal should also be doable with good champs but don't use your best champs for the first try.
-2. Take at least 3 high dmg champions (enemy max hp doesn't work on the shield) from different affinities per fight.
-3. You need to put your buffs/debuffs on in the first turn and get ready for the shield to be placed (more important for higher difficaulties)
-4. Use all your attacks to break the shield fast (3.6M in brutal).
-5. Do not use buffs, debuffs, heals, extend debuff duration until shield is broken.
-6. Use your support attacks on tentacles instead of main head while shield is up
-7. After shield is broken, then you can damage the main head and heal.
-8. Based on the Brutal boss stats, getting Res and Acc should be easy (specially with auras). Speed is a bit hard for the damage dealers but it's fine. We need to pile up damage after the boss takes the first turn.
-9. Dec Acc, Weaken, dec Atk, block buffs, are essential. Smite, dec Res, dec ACC are also useful.
-10. I think Leach and life drinker mastery can heal while shield is up.
-11. Increase Atk, inc Def, Block Debuffs, inc Spd are essential.
-12. Res of the buffs except continuous heals (can bring but do not use before or during shield phase)  are good with Shatter and Shield being the first choice.
-13. If you bring only 2 supports, you won't have an issue with over buffs but be mindful of that.
-14. This is my thinking but destroy max hp might be able to reduce the shield for longer fights.
-15. Best way to do this is to have three people (accounts) collaborate for the four weeks duration and decide which champs you're using for each week.
-
-If any points are correct , check they are incorperated in the ai prompt below:
-
-
 # RAID: Shadow Legends – Abyss Devourer Team Planner
 
 ## Role
